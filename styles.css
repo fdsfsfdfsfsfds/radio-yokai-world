@@ -1131,3 +1131,58 @@ section[id] {
     height: 36px;
   }
 }
+
+
+/* Galería automática conectada al feed público de YouTube. */
+.video-loading {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 2rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  color: var(--muted);
+  text-align: center;
+  background: rgba(18, 30, 70, .8);
+}
+
+.video-thumb-live {
+  min-height: 0;
+  aspect-ratio: 16 / 9;
+  background: #101a47;
+}
+
+.video-thumbnail-image {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.video-thumb-live .play-button,
+.video-thumb-live .thumb-label,
+.video-thumb-live .thumb-number {
+  z-index: 1;
+}
+
+.video-thumb-live::before {
+  background: linear-gradient(180deg, rgba(8, 15, 43, .28), transparent 42%, rgba(8, 15, 43, .42));
+}
+
+.video-thumb-fallback {
+  background: radial-gradient(circle at 50% 45%, #527cff, #1d307b 58%, #101a47);
+}
+
+#youtube-video-status {
+  min-height: 1.5rem;
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 700px) {
+  .video-thumb-live {
+    aspect-ratio: 16 / 9;
+  }
+}

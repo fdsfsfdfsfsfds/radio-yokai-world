@@ -1,0 +1,25 @@
+{
+  "channelId": null,
+  "channelUrl": "https://youtube.com/@radioykw",
+  "updatedAt": null,
+  "videos": [
+    {
+      "id": "AwMmqGRyJXw",
+      "title": "Un posible gran comienzo",
+      "url": "https://www.youtube.com/watch?v=AwMmqGRyJXw",
+      "publishedAt": ""
+    },
+    {
+      "id": "H869WVxsyoQ",
+      "title": "¡Evento festival del verano infernal!",
+      "url": "https://www.youtube.com/watch?v=H869WVxsyoQ",
+      "publishedAt": ""
+    },
+    {
+      "id": "im0L_Awv0X0",
+      "title": "Situación del servidor de wibble wobble",
+      "url": "https://www.youtube.com/watch?v=im0L_Awv0X0",
+      "publishedAt": ""
+    }
+  ]
+}
