@@ -79,7 +79,7 @@ async function main() {
     channelUrl,
     updatedAt: new Date().toISOString(),
     videos
-  }, null, 2) + "\\n", "utf8");
+  }, null, 2) + "\n", "utf8");
 
   console.log(`Se han guardado ${videos.length} vídeos recientes:`);
   for (const video of videos) console.log(`- ${video.title} (${video.id})`);
