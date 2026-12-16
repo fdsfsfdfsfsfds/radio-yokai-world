@@ -1,4 +1,4 @@
-import { mkdir, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { dirname } from "node:path";
 
 const channelUrl = process.env.YOUTUBE_CHANNEL_URL || "https://www.youtube.com/@radioykw";
@@ -71,6 +71,23 @@ async function main() {
 
   if (videos.length === 0) {
     throw new Error("El feed RSS no contiene vídeos públicos. Se conserva la lista anterior.");
+  }
+
+  let previous = null;
+  try {
+    previous = JSON.parse(await readFile(outputPath, "utf8"));
+  } catch (error) {
+    if (error.code !== "ENOENT") throw error;
+  }
+
+  const sameVideos = previous &&
+    previous.channelId === channelId &&
+    JSON.stringify((previous.videos || []).map(({ id, title, publishedAt }) => ({ id, title, publishedAt }))) ===
+    JSON.stringify(videos.map(({ id, title, publishedAt }) => ({ id, title, publishedAt })));
+
+  if (sameVideos) {
+    console.log("No hay vídeos nuevos ni cambios. No se crea ningún commit.");
+    return;
   }
 
   await mkdir(dirname(outputPath), { recursive: true });
