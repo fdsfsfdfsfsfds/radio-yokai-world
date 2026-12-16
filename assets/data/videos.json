@@ -1,25 +1,25 @@
 {
-  "channelId": null,
-  "channelUrl": "https://youtube.com/@radioykw",
-  "updatedAt": null,
+  "channelId": "UCXZg4_FY2MUvkaw7yt4omPA",
+  "channelUrl": "https://www.youtube.com/@radioykw",
+  "updatedAt": "2026-12-16T19:15:54.822Z",
   "videos": [
     {
-      "id": "AwMmqGRyJXw",
-      "title": "Un posible gran comienzo",
-      "url": "https://www.youtube.com/watch?v=AwMmqGRyJXw",
-      "publishedAt": ""
+      "id": "im0L_Awv0X0",
+      "title": "situacion del servidor de wibble wobble #yokaiwatch #yokaiwatchwibblewobble",
+      "url": "https://www.youtube.com/watch?v=im0L_Awv0X0",
+      "publishedAt": "2026-12-04T01:35:39+00:00"
     },
     {
       "id": "H869WVxsyoQ",
-      "title": "¡Evento festival del verano infernal!",
+      "title": "¡EVENTO FESTIVAL DEL VERANO INFERNAL! | yokai watch wibble wobble",
       "url": "https://www.youtube.com/watch?v=H869WVxsyoQ",
-      "publishedAt": ""
+      "publishedAt": "2026-11-24T12:44:29+00:00"
     },
     {
-      "id": "im0L_Awv0X0",
-      "title": "Situación del servidor de wibble wobble",
-      "url": "https://www.youtube.com/watch?v=im0L_Awv0X0",
-      "publishedAt": ""
+      "id": "AwMmqGRyJXw",
+      "title": "Un Posible Gran Comienzo :D",
+      "url": "https://www.youtube.com/watch?v=AwMmqGRyJXw",
+      "publishedAt": "2026-11-17T02:17:28+00:00"
     }
   ]
-}
+}\n
